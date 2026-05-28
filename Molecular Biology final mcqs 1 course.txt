@@ -1,0 +1,628 @@
+Southern blot hybridization is used:
+in molecular genetic methods!
+Using the cytogenetic method, you can detect:
+change in the number of chromosomes!
+Methods used in human genetics:
+twin, cytogenetic and biochemical!
+Causes of chromosomal diseases:
+polysomy!
+Determine the types of mutations that are characteristic of chromosomal diseases:
+duplications, deletions!
+Polymerase chain reaction (PCR) is used:
+for DNA propagation in vitro
+Define variability
+change in hereditary inclinations, as well as the variability of their manifestation in the process of development of organisms when interacting with the external environment!
+The frequencies of genes and genotypes in populations depend on:
+rate of mutation process
+
+The presence of an extra chromosome in the karyotype:
+Trisomy!
+
+Absence of one chromosome in the karyotype:
+monosomy!
+
+Disease requiring karyotype study:
+chromosomal!
+
+Genetic material of a cell after reduction meiotic division:
+1n2s!
+
+Genetic material of a cell after equational meiotic division:
+1n1s!
+Male sex cell whose genetic material is 2n4c:
+primary spermatocyte!
+Genetic material of the primary polar body:
+1n2s!
+disease requiring karyotype study:
+chromosomal!
+
+The stage used to study the karyotype:
+metaphase !
+
+The absence of one chromosome in a 2n-1 karyotype is called:
+monosomy!
+
+Female sex cell whose genetic material is 1n2c :
+secondary oocyte
+
+Zone of gametogenesis where cells divide by mitosis:
+distribution
+
+Genetic material of the 2nd polar body:
+1n1s
+
+The period of the mitotic cycle in which misalignment of chromosomes stops cell division:
+post-mitotic
+
+Change in genetic material leading to aneuploidy:
+quantity
+
+The process that results in recombinant variation:
+ gametogenesis
+
+Mutation related to intrachromosomal aberrations:
+invert
+
+Interchromosomal aberration:
+move
+
+A mutation in which a portion of a chromosome is flipped 180 degrees:
+invert
+
+A mutation that causes fetal death:
+lethal
+
+A scientist who participated in the creation of models of DNA structures.
+James Watson
+RNA triplet, complementary to AAT triplet
+UUА
+What is the process of self-replication of DNA called?
+Replication
+ DNA fragment encoding information about a single trace
+gene
+Monomer of nucleic acids
+nucleotide
+Monomer polypeptide chain protein
+amino acid
+The type of nucleic acid to which the fragment AGGCTGGCTAAGC belongs
+DNA
+The principle of complementarity in DNA strands is determined by nucleotides
+А-Т
+Which nucleotides are related by the Chargaff rule?
+G = C
+Location of prokaryotic DNA
+cytoplasm
+Location of eukaryotic DNA
+chromosome
+An informative fragment of the coding part of a gene is called
+exon
+An uninformative fragment of the coding part of a gene is called
+Intron
+Type of transmission of genetic information in living organisms
+general
+The replication process is
+self-replication of the DNA molecule
+Specialized transmission of genetic information
+RNA --- DNA --- protein
+Period during which replication occurs
+synthetic
+The principle of replication, stating that the direction of synthesis of daughter strands of DNA is 5 → 3
+unipolar
+Enzyme that terminates replication
+ligase
+An enzyme that can solve the problem of insufficient replication of the ends of the daughter strands of DNA.
+telomerase
+General transfer of genetic information
+DNA --- mRNA --- protein
+Principle of DNA replication complementarity
+A - T
+What is the principle of replication, which states that the synthesis of daughter strands of DNA is carried out in the opposite direction to the direction of the parent strand?
+antiparallel
+What principle of replication states that each strand of maternal DNA is a template for the synthesis of a daughter strand of DNA?
+semi-conservative
+What is the synthesis of mRNA from DNA called?
+transcription
+Site of formation of DNA-RNA-polymerase complex
+promoter
+RNA that serves as a template for protein synthesis
+mRNA
+DNA sequence that RNA polymerase binds to
+promoter
+Processing organism
+person
+Splicing process
+removal of introns and addition of exons
+Uninformative sequence between genes
+intron
+Informative sequence of the coding part of a eukaryotic gene
+Exon
+mRNA maturation process
+processing
+Three adjacent nucleotides are called:
+codon
+The principle that determines mRNA synthesis in the 5' → 3' direction
+universal-polar
+Polypeptide chain synthesis process
+broadcast
+Property of the genetic code when one amino acid can be encoded by several codons
+degeneracy
+Number of nonsense codons
+3
+What binds to the tRNA binding site?
+mRNA
+What is the genetic material of prokaryotic cells?
+nucleoid
+What is the genetic material of eukaryotes?
+chromosomes
+What does the triplet encode?
+amino acid
+Genetic code unit
+triplet
+The property of the genetic code, when one amino acid is encoded from 1 to 6 codons.
+degeneration
+The property of the genetic code when the order of codons in DNA corresponds to the order of amino acids in the polypeptide chain.
+collinearity
+Which site is present in the ribosome?
+A
+The process in which RNA is involved
+broadcast
+The process in which DNA is involved
+replication
+What sequence determines the species specificity of DNA?
+nucleotide
+RNA function
+implementation of genetic information
+Function of DNA
+transfer of genetic information
+Bonds forming double-stranded nucleic acids
+hydrogen
+Function of tRNA
+transfer of amino acids to ribosomes
+Function of mRNA
+information transfer to ribosomes
+The ratio of nucleotides that determines the differences between organisms
+<variant> A T / G C
+The ratio of nucleotides that determines the unity of all living organisms
+A G / T C
+A bond that forms one polynucleotide chain
+Phosphodiester
+ RNA having a mosaic structure
+nuclear
+Part of a gene that binds to RNA polymerase.
+promoter
+Product expected after transcription of the coding portion of a prokaryotic gene
+homogeneous RNA
+Product expected after transcription of the coding portion of a eukaryotic gene
+pre-mRNA
+DNA decoiling enzyme
+topoisomerase
+An enzyme that elongates the ends of chromosomes
+telomerase
+Which cells have high telomerase activity?
+tumor
+ Enzyme that ligates strands in replication
+ligase
+Enzyme that separates DNA strands
+ helicase
+The stage during which DNA replication occurs
+S phase
+An enzyme involved in the formation of a replication fork
+helicase
+An enzyme that stabilizes the sides of the replication fork
+SSB protein
+Enzyme that synthesizes daughter strands of DNA
+DNA polymerase
+An enzyme that solves the problem of insufficient replication of the ends of the daughter strands of DNA.
+telomerase
+The process in which DNA polymerase is involved
+replication
+Action characterizing splicing
+mRNA maturation
+An event that occurs during processing
+polyadenylation
+The splicing process is:
+mRNA exon attachment
+A principle that reflects the role of the DNA molecule as a template for mRNA synthesis
+conservative
+Subunit that binds to a coenzyme in prokaryotes
+Sigma
+An organism in which RNA polymerase does not require transcription factors
+bacterium
+ During processing,
+adding "cap"
+What allows you to use alternative splicing?
+presence of introns
+A type of RNA in which the order of nucleotides exactly matches the order of nucleotides in DNA
+mRNA
+Primary mRNA transcript maturation in eukaryotes
+recognition and removal of introns
+Enzyme involved in pre-mRNA processing
+endonuclease
+Are codes for amino acids
+codon
+Bind to tRNA using aminoacyl-tRNA synthetase
+amino acids
+Complementrans to codons on mRNA
+tRNA anticodons
+Protein Synthesis Matrix
+mRNA
+Functional region of the ribosome into which the first tRNA contributes its amino acid
+peptidyl region
+Functional region of the ribosome in which the formation of the polypeptide chain occurs
+peptidyl transferase site
+Function of peptidyl transferase
+amino acid binding
+Anticodons are...
+three nucleotides at one end of the tRNA
+Function of aminoacyl-tRNA synthetase
+amino acid binding to tRNA
+An enzyme that activates free amino acids
+aminoacyl-tRNA synthetase
+Process involving peptidyltransferase
+broadcast
+Codons are complementary with…
+anticodons
+The stage during which the cell's genetic material is active
+interphase
+A DNA molecule contains
+ deoxyribose
+An RNA molecule contains
+ ribose
+The structure of the DNA molecule
+double helix
+Typical structure of an RNA molecule
+contains ribose
+Function of DNA
+storage of genetic information
+mRNA function
+rewriting genetic information
+Features of leading strand synthesis
+continuous
+Features of lagging strand synthesis
+intermittent
+Organisms that have the problem of insufficient replication of the ends of DNA daughter strands
+eukaryotes
+Features of DNA replication in eukaryotes
+RNA primers are synthesized
+An enzyme involved in the formation of the replication fork
+helicase
+Directions determined by Crick's main postulate
+implementation of genetic information
+Alternative splicing
+occurs in eukaryotes
+Features of transcription in prokaryotes
+primary transcript contains no introns
+Mature mRNA
+is formed by capping, polyadenylation and splicing
+The structure of the primary transcript in eukaryotes
+consists of exons and introns
+Principle of transcription
+complementarity
+Enzyme involved in post-transcriptional modification of eukaryotic mRNA
+endonuclease
+Participates in the broadcast
+ribosome
+Participates in the broadcast process
+enzymes
+The component involved in the translation process
+amino acids
+Sense codons
+code for amino acids
+Enzyme involved in translation
+aminoacyl-tRNA synthetase
+Prokaryotic cell genetic material
+nucleoid
+ First level of chromatin packaging
+nucleosome
+Stage of the mitotic cycle suitable for studying chromosomes
+metaphase
+The main component of chromosomes
+chromatin
+Type of fibril characteristic of the structural components of the chromosome
+nucleoprotein
+An organism in which the genetic material of the cell is a circular chromosome
+bacterium
+ A cell with a haploid set of chromosomes
+ mature sex cell
+A set of chromosomes typical for a karyotype
+diploid
+What is the name of the long arm of a chromosome according to the Parisian classification?
+q
+What is the name of the short arm of a chromosome according to the Parisian classification?
+p
+Genetic composition in the haploid set
+genome
+Chromosome with equal arms
+metacentric
+Chromosome with unequal arms
+submetacentric
+Chromosome with one arm and a centromere located at the posterior end
+telocentric
+Set of chromosomes typical for the genome
+haploid
+The phase of mitosis during which chromosome despiralization and cytokinesis occur
+telophase
+Stage of mitosis during which bivalent chromosomes are formed
+zygotene
+The stage of mitosis during which homologous chromosomes exchange similar segments
+pachytene
+The phase of meiosis during which the bivalent chromosomes are located at the equator of the cell
+metaphase
+The phase of mitosis during which the genetic material is 2n 2c
+telophase
+The set of chromosomes in spermatogonia
+diploid
+<question> Genetic material of a cell during prophase of mitosis
+<variant> 2n4c
+<question> The period of the mitotic cycle during which the restoration of the cellular structure and cell growth occurs
+<variant> post-mitotic
+<question> What makes it possible to reduce the length of chromosomes during the prophase of mitosis?
+<variant> condensation
+<question> The result of spermatogenesis
+<variant> 4 mature spermatozoa
+<question> The period of the mitotic cycle during which the DNA molecule doubles
+<variant>S
+<question> The phase of the mitotic cycle during which the spindle apparatus is formed
+<variant> metaphase
+<question> Absence of one chromosome in the karyotype
+<variant> monosomy
+<question> The presence of an extra chromosome in a karyotype is called
+<variant> trisomy
+<question> Formula of polyploidy
+<variant> 2n+n
+<question> Trisomy formula
+<variant> 2n+1
+<question> Define variability
+<variant> change in hereditary inclinations, as well as their variability! manifestations in the process of development of organisms in interaction with the external environment!
+<question> A genotype is:
+<variant> set of all genes received from parents!
+<question> Hereditary information in DNA:(1)
+<variant> is stored!
+<question> Hereditary information i-RNA:
+<variant> implements!
+<question> Crick's basic postulate defines:
+<variant> types and directions of transfer of hereditary information!
+<question> The species specificity of DNA depends on the sequence:
+<variant> nucleotides!
+<question> An RNA molecule contains:
+<variant> ribose, nitrogen base and phosphoric acid residue!
+<question> Characteristic of the DNA molecule:
+<variant> consists of two polynucleotide chains!
+<question> Hydrogen bonds form between:
+<variant> purine and pyrimidine!
+<question> Nucleic acids are composed of:
+<variant> nitrogenous bases!
+<question> tRNA functions:
+<variant> transfer of amino acids to the site of protein synthesis!
+<question> Characteristic of eukaryotic genes:
+<variant> are made up of introns and exons!
+<question> Characteristic of prokaryotic genes:
+<variant> are made up of exons only!
+<question> DNA triplet - AAT. Determine its complementary mRNA triplet:
+<variant> UUA!
+<question> Nucleic acid monomers:
+<variant> nucleotides!
+<question> DNA strands are called:
+<variant> coding, non-coding!
+<question> According to the functional role of DNA strands, there are: (1)
+<variant> sensitive, insensitive, transcribed!
+<question> The types of transfer of hereditary information are called: (1)
+<variant> general, specialized, prohibited!
+<question> The DNA molecule exists in nature in the following forms: (1)
+<variant> B-shape and Z-shape!
+<question> Type of transfer of hereditary information that takes place under experimental conditions: (1)
+<variant> DNA is a protein!
+<question> DNA replication is driven by the following principles: (1)
+<variant> complementarity, unipolarity
+<question> Leading DNA strand is synthesized: (1)
+<variant> in 5' to 3' direction, continuous
+<question> Lagging DNA strand is synthesized: (1)
+<variant> in 5' to 3' direction, broken
+<question> To synthesize a lagging DNA strand, you need: (1)
+<variant> RNA primer, free 3' end, DNA ligases,
+<question> The replication fork is formed by the action of enzymes: (1)
+<variant> helicases, topoisomerases
+<question> A piece of DNA from the start of replication to the end of replication is called: (1)
+<variant> replicon
+<question> The template process by which each strand of DNA is a template for DNA synthesis is called:(1)
+<variant> replication
+<question> The constancy of the number of chromosomes in a series of cell generations is ensured by the processes: (1)
+<variant> replication
+<question> The synthesis of DNA daughter strands is provided by enzymes: (1)
+<variant> RNA primase, DNA polymerase, topoisomerase
+<question> "Hayflick limit" is: (1)
+<variant> dependence of the number of cell divisions on a person's age
+<question> Telomeres are characterized by: (1)
+<variant> are located at the ends of chromosomes
+<question> Translocation is: (1)
+<variant> move telomerase one telomere repeat
+<question> DNA-RNA polymerase complex is formed on: (1)
+<variant> promoter
+<question> Activation of free amino acids is carried out with the participation of: (1)
+<variant> ATP
+<question> The operon is not active if:(1)
+<variant> repressor protein bound to operator
+<question> What is the tRNA anticodon complementary to: (1)
+<variant> codon on mRNA
+<question> Characteristic of mature eukaryotic mRNA:(1)
+<variant> consists of exons only
+<question> Eukaryotic mRNA processing involves: (1)
+<variant> polyadenylation, capping and splicing
+<question> Alternative pro-mRNA splicing is characterized by:(1)
+<variant> by stitching exons in different sequences and combinations
+<question> Enzyme involved in translation:(1)
+<variant> aminoacyl-t-RNA synthetase
+<question> Splicing includes processes:(1)
+<variant> recognition and excision of introns
+<question> Gene expression includes processes: (1)
+<variant> transcriptions, translations
+<question> Transcription efficiency depends on functioning: (1)
+<variant> operator
+<question> In prokaryotes, RNA polymerase: (1)
+<variant> provides the synthesis of three types of RNA (rRNA, mRNA, tRNA)
+<question> Bacteria have RNA polymerase: (1)
+<variant> recognizes Pribnov's box
+<question> Eukaryotic RNA polymerase I provides the synthesis of: (1)
+<variant> rRNA
+<question> Features of translation in bacteria: (1)
+<variant> association of translation with transcription
+<question> The small subunit of the eukaryotic ribosome contains: (1)
+<variant> 18 S rRNA
+<question> Peculiarities of translation mechanisms in eukaryotes: (1)
+<variant> Ribosomes first enter the capped 5/ end of the mRNA
+<question> Translation is processes: (1)
+<variant> transfer of genetic information from mRNA to protein
+<question> Folding is: (1)
+<variant> folding the peptide chain into a three-dimensional structure
+<question> Features of translation in eukaryotes: (1)
+<variant> translation and transcription are separated in space and time
+<question> Broadcast initiation: (1)
+<variant> active ribosome assembly
+<question> The formation of a protein molecule by combining amino acids is carried out by an enzyme: (1)
+<variant> peptidyltransferase
+
+<question> The following types of transcriptional control have been observed in prokaryotes: (1)
+<variant> positive, negative
+<question> The protein synthesized by the regulator gene and controlling the operation of the operon is called: (1)
+<variant> repressor
+<question> Inducible transcription systems are turned on in the presence of: (1)
+     <variant> inductor
+     
+<question> If the work of the operon is turned on at a low content of the corepressor, then it refers to the types of regulation: (1)
+<variant> repressible
+<question> An operon consists of: (1)
+<variant> promoter, operator, structural genes
+<question> In eukaryotes, gene expression is regulated at levels: (1)
+<variant> transcription, post-transcriptional, post-translational
+<question> Repressible transcription systems are inactive when abundant: (1)
+<variant> corepressor, end product of synthesis
+<question> The transcriptional level of control of gene expression in prokaryotes is carried out by factors: (1)
+<variant> initiation, elongation and termination
+<question> Regulation of gene expression in eukaryotes at the post-translational level is carried out by: (1)
+<variant> ligands, foldases, chaperones
+
+<question> Dysregulation of gene expression in eukaryotes at the post-translational level leads to the formation of abnormal: (1)
+<variant> proteins
+<question> The human genome contains: (1)
+<variant> 3 billion nucleotides
+<question> A gene consists of: (1)
+<variant> regulatory and coding sequence
+<question> The gene matches the following representations:(1)
+<variant> one gene - one polypeptide
+<question> Translational control of prokaryotic gene activity is determined by: (1)
+<variant> number of active ribosomes
+<question> Regulation of the activity of eukaryotic genes at the genomic level is carried out by: (1)
+<variant> inactivation of one of the X chromosomes in the female genotype
+<question> The activity of eukaryotic genes at the transcriptional level is controlled by: (1)
+<variant> cytosine DNA methylation
+<question> Speed ​​and efficiency of gene expression is controlled by: (1)
+<variant> enhancer sequences
+<question> Positive control of gene activity observed: (1)
+<variant> in the presence of catabolic activating protein (CAP)
+<question> The promoter sequence of prokaryotic genes contains: (1)
+<variant> Pribnow box
+<question> The regulatory sequences of eukaryotic genes are called: (1)
+<variant> attenuators
+<question> 2n2C is typical for the period: (1)
+<variant> presynthetic
+<question> Factors accelerating mitosis: (1)
+<variant> growth factors
+<question> Human somatic cells divide: (1)
+<variant> mitosis
+<question> An important role in the regulation of the cell cycle is played by: (1)
+<variant> protein kinase
+
+The following complexes are active during the G2 period: (1)
+cyclin B-Cdk 1
+Apoptotic genes are activated by: (1)
+p53 protein
+Factors that inhibit mitosis: (1)
+colchicine
+Chromatid separation to the poles occurs in ……..  stage: (1)
+anaphase
+In the post-synthetic period  are: (1)
+protein synthesis, ATP
+2n4C is typical for periods: (1)
+mitosis (metaphase)
+What happens in prophase of mitosis: (1)
+ nuclear envelope dissolves
+Formula specific to sex cells: (1)
+1n1C
+The most important role in the regulation of the cell cycle is played by: (1)
+protein kinase
+The following complexes are active in the G2 period: (1)
+cyclin B-Cdk 1
+ Apoptosis genes are activated by: (1)
+p53 protein
+Factors that inhibit mitosis process: (1)
+colchicine
+Chromatid separation to the poles occurs in: (1)
+anaphase
+In the post-synthetic period, there are: (1)
+protein synthesis, ATP
+2n4C is typical for: (1)
+mitosis (metaphase)
+In prophase of mitosis: (1)
+nuclear envelope dissolves
+Set of sex cells: (1)
+ 1n1C
+Caspases are subdivided into: (1)
+serine, cysteine
+Action of apoptase: (1)
+results in DNA fragmentation
+An increase in the concentration and activity of the p53 protein occurs when: (1)
+in the presence of the ARF protein
+Partial proteolysis of target proteins by caspases leads to: (1)
+changes in plasmalemma lipid composition
+Malformations arising from violation of apoptosis mechanisms: (1).
+syndactyly
+The process of transformation of a normal cell into a tumor cell (tumor transformation) is called: (1)
+oncogenesis
+The causes of tumor cell transformation are: (1)
+somatic mutation
+Malignant tumors are characterized by: (1)
+monoclonal tumor
+Tumor cell transformation begins with primary damage: (1)
+genes
+Tumor cell transformation is characterized by: (1)
+ uncontrolled cell division
+The action of carcinogenic factors leads to: (1)
+conversion of proto-oncogenes to oncogenes
+Tumor cell transformation occurs as a result of: (1)
+tumor suppressor gene mutations
+
+Eye cancer (retinoblastoma) occurs as a result of: (1)
+homozygotization of the mutant allele of the Rv gene
+Tumor cell transformation is characterized by: (1)
+the presence of mutations in the p53 gene
+Under normal conditions, cell division is controlled by the following factors: (1)
+stimulating, inhibitory
+Factors leading to the occurrence of tumors: (1)
+tumor viruses
+Carcinogenic factors lead to the following disorders of the genome structure: 
+chromosomal (aberration), gene, genomic mutations
+
+Stages of transformation of a normal cell into a tumor cell: (1)
+promotion, progression
+To study the structure of DNA, the following are used:
+molecular genetic method!
+The cytogenetic method includes:
+fluorescent hybridization method (FISH method) !
+The purpose of genealogical analysis is:
+establishing the hereditary nature of the trait!
+An X-linked recessive type of trait inheritance is characterized by:
+is transmitted from the carrier mother!
+Phases of transformation of a normal cell into a tumor cell: (1)
+promotion, progression
+For study the structure of DNA, the following are used:
+molecular genetic method!
+The cytogenetic method includes these :
+fluorescent hybridization method (FISH method) !
+ The aim of genealogical analysis is:
+establishing the hereditary nature of the trait!
+The X-linked recessive type of trait inheritance is characterized by:
+it is transmitted from the carrier mother!
+
+
+
+ 

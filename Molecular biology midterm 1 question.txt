@@ -1,0 +1,748 @@
+Midterm I Molecular Biology 
+
+< ****1>Location of the acrocentric chromosome centromere?
+<????t>  Closer to one arm
+<????t>  Exactly in the middle of the chromosome
+<????t>  At one end of the chromosome
+<????t>   Exactly in the middle of the chromatids
+<????t>   At one end of chromatids
+
+<****1>  Which cell organelle is responsible for protein synthesis?
+<????t>   Ribosomes
+<????t>  Nucleus 
+<????t>  Vacuole
+<????t> Mitochondria
+<????t> Lysosome
+
+< ****2> Determine which substances belong to the main chemical components of the chromosome and how much they contain?
+<????t>  DNA (40%), histone protein (40%) non- histone proteins (20%)
+<????t> DNA (30%), RNA (30%), histone protein (40%)
+<????t>  Acid proteins (40%),basic proteins (40%),RNA (20%)
+<????t>  Histone protein (20%), non- histone proteins (40%), DNA (20%)
+<????t>  DNA (40%), histone protein (60%)
+
+<****2> The beads on a string  lined up in DNA are made up of two molecules of 4 types of histone protein, determine what it is called?
+<????t>  Nucleosome
+<????t>  Chromosome
+<????t>  Chromonema
+<????t>  Chromotide
+<????t>  Nucleomer
+
+<****2 > Determine what is called the set of quantitative and morphological dimensions of diploid chromosomes characteristic of any animal organism type?
+<????t>  Karyotype
+<????t>  Genotype
+<????t>  Phenotype
+<????t>  Genome
+<????t>  Chromosome
+
+< ****2> determine which classification carried out the grouping into chromosomes by morphological size, shoulder length and location of the centromere?
+<????t>  Denver classification
+<????t>  Parisian classification
+<????t>  Maxim – Gilbert method
+<????t>  Sanger method
+<????t>  Chargaff rule
+
+<****2>in which method is shown below, each chromosome is colored with a specific color, and this Color is not repeated on other chromosomes?
+<????t>  FISH-staining method
+<????t>  Q- staining method
+<????t>  R- staining method
+<????t>  S- staining method
+<????t>  T- staining method
+
+< ****1> Determine which of the following are pyrimidine nitrogenous bases that make up DNA?
+<????t>  Cytosine and thymine
+<????t>  Adenine and thymine
+<????t>   Uracil and cytosine
+<????t>  Adenine and guanine
+<????t>  Adenine and adenine
+
+<****2> there are 64 codons in the genetic code, of which 61 codons define amino acids, the other 3 codons are nonsenses, which of the following belongs to the nonsense  codon?
+<????t>  UAG
+<????t>   AAT
+<????t>   TGA
+<????t>   ATG
+<????t>   TAA
+
+< ****2> Determine which DNA molecule contains a TAG triplet, which is complementary to the same triplet in the RNA molecule?
+<????t>  AUT
+<????t>  TTA
+<????t>  AAU
+<????t>   TTU
+<????t>  UUT
+
+< ****2> Determine which nucleotide series the RNA polymerase enzyme binds to in the regulatory part of the gene structure during the transcription process?
+<????t>  Promoter
+<????t>  Operator
+<????t>  Enhancer
+<????t>  Silencer
+<????t>  Attenuator
+
+<****2> Determine in what part of the gene is the site that increases the transcription rate in the molecular structure of the gene, and what is it called a series of nucleotides?
+<????t>  Enhancer
+<????t>  Exon
+<????t>  Intron
+<????t>  Spacer
+<????t>  Silencer
+
+
+<****2> Determine the structure of the response to the synthesis of the one polipeptide list by Benzer and find out what term it is called?
+<????t>  Cystron
+<????t> Recon
+<????t>  Intron
+<????t>  Promoter
+<????t>  Attenuator
+
+< ****2> Determine if it is a coenzyme that suppresses the hydrogen bonds between the nitrogenous bases during DNA replication that occurs in the cell nucleus?
+<????t>  Helicase
+<????t>  SSB-protein
+<????t> ligase
+<????t> Primase
+<????t>  Topoisomerase
+
+< ****2> Determine if the replication in the cell nucleus is more likely to be destroyed by the superorder, as occurred during the divergence of chains in the nucleolecule?
+<????t>  Topoisomerase
+<????t> ligase
+<????t> Acetylochaline
+<????t> Neuromediator
+<????t> Helicase
+
+< ****2>  Determine which enzyme synthesizes a new strand according to the complementary principle from the matrix strand of DNA during replication?
+<????t>  DNA polymerase
+<????t>  Topoisomerase
+<????t>  SSB-protein
+<????t>  Helicase
+<????t>  < Ligase
+
+<****2>  During the replication process, a number of short fragments are synthesized in the DNA of the accompanying young chain. Find out what these fragments are called?
+<????t>  Okazaki fragment
+<????t>  SSB-protein
+<????t>  Primase
+<????t>  Helicase
+<????t>  Topoisomerase
+
+<****2> Determine by what method the replication of each primary DNA molecule of all cellular organisms is carried out?
+<????t>  Semi-conservative
+<????t>  Antiparallel
+<????t>  Complementary
+<????t>  Unipolarity
+<????t>  Discontionous 
+
+< ****2> Replication is carried out by a number of principles, and determine which principle corresponds to the synthesis of a new DNA strand in the direction of 5' to 3'?
+<????t>  Unipolarity
+<????t>  Complementarity
+<????t>  Semi-conservative
+<????t>  Antiparallel
+<????t>  Discontinous
+
+< ****2> RNA polymerase is a complex structure consisting of a corenzyme and holoenzyme, consisting of 6 subunits, what function does the Sigma subunit in its composition perform?
+<????t>  Start signal recognition in DNA molecule
+<????t>  Participates in the maturation of m-RNA
+<????t>  Ends to  transcription
+<????t>  Completion of m–RNA synthesis
+<????t>  Continue transcription
+
+<****2> During transcription, immature pro-m-RNA is synthesized, after which its maturation is carried out and m-RNA matures, what is the name of this process?
+<????t>  Processing
+<????t>  Translocation
+<????t>  Transcription
+<????t>  Peplication
+<????t>   Degradating 
+
+<****2> Determine which RNA transports amino acids to ribosomes during the translation process occurring in the cytoplasm of the cell?
+<????t>  t-RNA
+<????t >m- RNA
+<????t>  r- RNA
+<????t>  DNA matrix
+<????t>  Pre-mRNA
+
+<****2> The transition of hereditary information from the language of nucleotides to the language of amino acids depends on the genetic code, which has several properties. For example, what property attribute the determination of an amino acid by several codons?
+<????t> Degenerecy
+<????t>  Codon assignment
+<????t>  Universality
+<????t>  Collinearity
+<????t>   Commaless 
+
+<****2> the transition of hereditary information from the language of nucleotides to the language of amino acids depends on the genetic code, which has several properties. For example, what property attribute to the fact that all living organisms have the same genetic code?
+<????t>  universality
+<????t>  Codon assignment
+<????t>  Degenerecy
+<????t>  Collinearity
+<????t>  Commaless
+
+<****2> Determine which enzyme restores phosphodiester bonds between single-stranded Okazaki fragments during DNA molecule replication?
+<????t> Ligase
+<????t>  Lipase
+<????t>  Nuclease
+<????t>  Primase
+<????t>  Polymerase
+
+<****2> Eukaryotes, two types of DNA polymerase are involved in DNA replication. Specify which DNA polymerase is involved in the synthesis of the accompanying sequence of nuclear DNA replication?
+<????t> Alpha
+<????t>  Beta
+<????t>  Gamma
+<????t>  Epsilon
+<????t>  Omega
+
+<****2> Eukaryotes, two types of DNA polymerase are involved in DNA replication. Specify which DNA polymerase is involved in the synthesis of the leading sequence of nuclear DNA replication?
+<????t>  Delta
+<????t>  Beta
+<????t>  Gamma
+<????t>  Epsilon
+<????t>  Omega
+
+<****2> Find out what stages the cycle of telomerase activity consists of in the restoration of the last regions of chromosomes during the replication process?
+<????t>  Elongation
+<????t>  Translation
+<????t>  Initiation
+<????t>  Termination
+<????t>  Transcription
+
+<****2> Determine what function telomerase performs in order for complete chromosome synthesis to occur during the replication process?
+<????t>  Lengthens end regions of chromosomes
+<????t>  Serves only in nerve cells
+<????t>  Serves in somatic cells
+<????t>  Expands the central regions of chromosomes
+<????t>  Serves on the replication fork
+
+<****2> The  transition of hereditary information from the language of nucleotides to the language of amino acids depends on the genetic code, which has several properties. For example, to what property do we attribute that 3 nitrogenous bases define one amino acid in the polypeptide chain?
+<????t>  Codon assignment 
+<????t>  Degenerecy
+<????t>  Universality
+<????t>  Collinearity
+<????t>  Commaless 
+
+<****2> After the transcription process, pre-m-RNA is synthesized in eukaryotes, after which its processing takes place and matures, the information parts are sewn and an additional part is connected in the directions 5 to 3 prime what processes are taking place there?
+<????t>  Capping, polyadenylation, splicing
+<????t>  Copy, delete, extend
+<????t>  Polyphosphorylation, polyadylation
+<????t>  Scan, continue, cap
+<????t>  Hybridization, reduplication
+
+<****2> After the transcription process, pre-m-RNA is synthesized in eukaryotes, and then what processes occur in the post-transcription modification of m–RNA during its processing ?
+<????t>  Trimming of introns, stitching of exons
+<????t>  Shearing of introns and exons
+<????t>  Sitching of exons and introns
+<????t>  Amino acid stitching
+<????t>  Removal of triplets
+
+<****2> After the transcription process, pre-m-RNA is synthesized, followed by the phenomenon of alternative splicing in the process of pre-m-RNA processing. What are the characteristics of alternative splicing?
+<????t>  Different arrangement of exons and stitching in combinations
+<????t> Stitching introns in different sequences and combinations
+<????t> Stitching of exons and introns
+<????t> Appearance of single strand of m-RNA
+<????t> Protein synthesis 
+
+<****1> Functions of aminoacyl, t-RNA synthesis 
+<????t>  Binding of amino acids to T-RNA
+<????t>  Amino acid crosslinking
+<????t>  Proper amino acid binding control
+<????t>  Cell death control
+<????t>  Control of the binding of t-RNAs
+
+< ****2> The molecular structure of prokaryotic genes consists of two parts regulatory and coding. Find out what is the correct order of placement of sites in the regulatory order?
+<????t> Pribnov-box, promoter, operator
+<????t> Promoter, Pribnov-box, enhancer
+<????t>  Operator, promoter, Pribnov-box
+<????t>  Promoter, operator, Hogness-box
+<????t>  Promoter, Pribnov-boxing, Hogness-box
+
+< ****2>  The molecular structure of eukaryotic genes consists of two parts regulatory and coding. Find out what is the correct order of placement of sites in the regulatory order?
+<????t>  GC -box, TCAT box, Goldberg Hogness or TATA box
+<????t> Promoter, operator, Hogness-box
+<????t>  Operator, Pribnov-box, terminator
+<????t>  Operator, Hogness-box, enhancer
+<????t>  Operator, attenuator, Hogness-box
+
+<****2> Determine the common types of transfer of hereditary information according to the central dogma of molecular biology and determine which of the following answers is correct?
+<????t>  DNA-DNA; DNA-RNA; m-RNA-protein
+<????t>  DNA-m-RNA; RNA-m-RNA; RNA-DNA
+<????t>  DNA-DNA; DNA-m-RNA; DNA-protein
+<????t>  DNA-protein; m-RNA-DNA; m-RNA-protein
+<????t> RNA-RNA; DNA-protein; DNA-m-RNA
+
+<****2> When DNA replication occurs, determine which enzymes are involved in the formation of the replication fork, when the DNA strands diverge from each other?
+<????t> Helicase, topoisomerase, SSB-protein
+<????t> Polymerase, ligase, topoisomerase
+<????t> Primase, ligase, SSB-protein
+<????t>  Topoisomerase, luminase, ligase
+<????t>  Chimerase, chemicerase, SSB-protein
+
+
+<****2> The genetic code contains a total of 64 codons, of which 61 codons identify amino acids, the other 3 codons  are nonsenses. Find out which is the correct combination of three (nonsense) codons?
+<????t> UAA, UGA, UAG
+<????t> UUU, UAA, UUA
+<????t> UAG, UAU, UAC
+<????t> UAA, UAG, UAC
+<????t> UUA, UAA, UCC
+
+<****2> There  are 64 codons in the genetic code, of which 61 codons define amino acids, the other 3 codons are nonsenses, which of the following belongs to the coding  codon?
+<????t> UAC, UCC, UCG
+<????t> UUU, UAC, UAG
+<????t> UAA, UAC, UAG
+<????t> UUU, UAA, UAG
+<????t> UAA, UGA, UAG
+
+<****2>  A monomer or unit of structure of nucleic acids. It has 5 types of structures, each with 3 components, what is it called, and determine which of the given ones below?
+<????t>  Nucleotide
+<????t> Nucleoside
+<????t> Nucleohiston
+<????t> Nucleomer
+<????t> Nucleosome
+
+< ****1>  What participates in tranlation process
+<????t>  m-RNA, t-RNA, ribosomes
+<????t>  Ribosome, DNA, amino-acyl t-RNA synthetase
+< ????t > DNA, a-RNA, ribosomes
+<????t>  Ribosome, amino-acyl t-RNA ligase, peptidyle transformase
+<????t>  m-RNA, sigma-factor, ribosomes
+
+< ****2 > What function does amino-cyl-t-RNA-synthetase produce?
+<????t>  Breakdown of t-RNA and balance with supporting amino acid
+<????t>  Fragmentation of DNA, binding of DNA and t-RNA
+<????t>  Ribosome binding, Binding of DNA and ribosomes
+<????t>  Gene promotion, link operator and amino acids
+<????t>  Binding with peptidyltransferase, m-RNA and amino acid
+
+< ****2>What is the  function peptidyltransferase ?
+<????t>  Binding with ribosomes and education binding between amino acids
+<????t>  Binding between DNA and binding and amino acids 
+<????t>  Binding of RNA and DNA
+<????t>  Binding of t-RNA and DNA codons
+<????t>  Binding m-RNA to the genome
+
+<****1>  Amino acid is coded.
+<????t>   Codon, triplet
+<????t>  Nucleotide, nucleosome
+<????t>  Recon, muton
+<????t>  Genome, gen
+<????t>  Duplet, monoplet
+
+<****1> What is the  anticodon?
+<????t>  Three nucleotides one loop of  the t-RNC
+<????t>  Group of nucleotides in RNA
+<????t>  Three nucleotides on the end channel
+< ????t > DNA fragment, complementary one from the codon channel
+< ????t > Part channel, complementary one from t-RNA codons
+<****3>  if the nucleotide series in DNA matches the amino acid series in the protein. 
+<????t>   Collinearity
+<????t>   Codon assignment 
+<????t>   Degenerecy
+<????t>   Universality
+<????t>   Commaless 
+
+< ****1> What is involved in protein biosynthesis
+<????t>  m-RNA, t-RNA, ribosome
+<????t>  t-RNA, DNA, ribosome
+<????t>  DNA, a-RNA, primers
+<????t>  m-RNA, chromosomes, RNA polymerase
+<????t>  m-RNA, mitochondria, lysosome
+
+<****1> The scientist who proved that the genetic code is tripartite and proposed it in 1961
+<????t>   F.Crick
+<????t>  D. Watson
+<????t> E. Chargaff
+<????t>  L. Polling
+<????t>  M. Wilkins
+
+<****1>  The property of the genetic code "no punctuation marks between the three strands of DNA"
+<????t>   Commaless 
+<????t>   Collinearity
+<????t>   Codon assignment 
+<????t>   Degenerecy
+<????t>   Universality
+<****2> During translation, free amino acids in the cytoplasm cannot participate in the formation of polypeptide chains, for this they must be activated. Find out which enzyme activates amino acids?
+<????t>  Aminoacyl-t-RNA-synthetase
+<????t> RNA primase
+<????t>  DNA polymerase
+<????t> RNA polymerase
+<????t>  Peptidyltransferase
+
+< ****1> Cell with high telomerase activity
+<????t>  Column
+<????t>  Somatic
+<????t>  Prokaryotic
+<????t> Nerve
+<????t>  Skin
+
+<****2 > The sequence of the DNA molecule consists of АТCАCCCG  what is the nucleotide series of the second sequence?
+<????t>  TAGTGGGC
+<????t>  А Т CА C CCG
+ <????t> T A G C T C G
+<????t>  C HC A A T T G
+<????t>  G A T C G T A G
+
+<****2> Pre-m-RNA is synthesized while transcription takes place. After processing in pre-m-RNA, matrix RNA is formed, determine what parts are left in it?
+<????t>  Exons
+<????t>  Transcriptones
+<????t>  Anticodons
+<????t>  Introns
+<????t>  Codons
+
+<****2> Determine which nucleotide sequence the enzyme, which heats up along RNA polymerase-dependent DNA during the transcription process, stops when it reaches?
+<????t> Terminator
+<????t> Promoter
+<????t> Repressor
+<????t> Operator
+<????t> Regulator
+<****2 > Determine which part of the eukaryotic gene does not provide information about the order of amino acids in the polypeptide chain?
+<????t> Intron
+<????t> Exon
+<????t> Muton
+<????t> Recon
+<????t>  Cystron
+
+<****2 > As the transcription process progresses, determine what is called a special system of nucleotide series that reduces its speed?
+<????t>  Silencer
+<????t>  Attenuator
+<????t>  Promoter
+<????t>  Operator
+<????t>  Terminator
+
+<****2> Determine the number of polypeptide chains synthesized in prokaryotes, determine what is called the part of the gene in which the information is recorded?
+<????t>  Cystron
+<????t>  Intron
+<????t>  Spacer
+<????t>  Silencer
+<????t>  Recon
+
+
+< ****2> Determine from the indicators below an enzyme with reverse replication tendency 3'→ 5 ' exonuclease activity capable of correcting incorrectly synthesized nucleotides?
+<????t>  DNA polymerase
+<????t>  Primase
+<????t>  Topoisomerase
+<????t> Exonuclease
+<????t> Helicase
+
+<****2>The beginning of the replication process occurs with the breaking of hydrogen bonds between the double chain at the locations of special nucleotides (it) of the DNA molecule. What is the name of an enzyme that breaks hydrogen bonds?
+<????t>  Helicase
+<????t>  SSB-protein
+<????t>  Exonuclease
+<????t>  Topoisomerase
+<????t>  Primase
+<****2> in the DNA molecule, there is no complete replication in the telomeric regions of the chromosome, which enzyme is completely replicated?
+<????t>  Telomerase
+<????t>  Primase
+<????t> Ligase
+<????t>  Topoisomerase
+<????t>  Helicase
+
+<****3>In order to synthesize new strands of DNA in the replication process, the DNA polymerase enzyme needs an RNA primer or primer. Determine which enzyme is used to synthesize RNA-primary?
+<????t>  Primase
+<????t>  SSB-protein
+<????t>  Topoisomerase
+<????t>  Nucleolus
+<????t>  Helicase
+
+<****3> In order to  DNA replication to occur, a special enzyme is required that activates DNA polymerase, in some cases this enzyme can break down a DNA molecule into individual nucleotides. What enzyme is used to break down DNA?
+<????t>  Nuclease
+<????t>  SSB-protein
+<????t>  Topoisomerase
+<????t>  Helicase
+<????t>  Primase
+
+<****3> in order  to DNA replication to occur, two strands of DNA must be separated from each other by a separating enzyme. What enzyme is used to detach DNA sequences?
+<????t>  Helicase
+<????t>  Topoisomerase
+<????t>  SSB-protein
+<????t>  DNA polymerase
+<????t> Ligase
+
+<****3> During transcription, Pre-m-RNA is synthesized, followed by several processes, resulting in mature information RNA. Find out what process is used?
+<????t> Processing
+<????t>  Capping
+<????t> Polyadenylation
+<????t> Splicing
+<????t> Spacer
+<****3> to regulate gene activity in prokaryotes, which of the levels of regulation listed below would you use?
+<????t>  transcription
+<????t> reparation
+<????t>  posttranscriptional
+<????t> chromosomal
+<????t> replication
+
+<****3>  Regulation  gene activity in eukaryotes, which of the levels of regulation listed below would you use?
+<????t> Post transcription
+<????t> Peparation
+<????t>  Chromosomal
+<????t> Replication
+<????t>  Regeneration
+
+<****3> The process of regulating gene activity in prokaryotes, what level would you implement using the following?
+<????t>  Translation
+<????t> Replication
+<????t> Reparation
+<????t>  Chromosomal
+<????t>  Regeneration
+
+<****3> If the regulation of gene expression in eukaryotes was violated at the post translational level, which structures would result in anomalies?
+<????t>  Proteins
+<????t> Fats
+<????t> Carbohydrates
+<????t> Monosaccharides
+<????t> Glycosides
+
+<****3> The  sequence of amino acid residues in the polypeptide molecule was known. What is the name of the gene in the DNA molecule that encodes this series of amino acids?
+<????t> Structural gene
+<????t> Promoter
+<????t> Pseudogen
+<????t> Operator
+<????t> Terminator
+
+<****1> The scientists influenced fungi with X-rays and, in the course of studying various mutations that appeared in 1941, discovered the relationship between genes and enzymes and formulated the "one gene-one enzyme" hypothesis?
+<????t>  D. Biddle and E. Tatum
+<????t>  S. Benzer
+<????t>  A. Serebrovsky and N. Dubinin
+<????t>  K. Mullis
+<????t> Tiyo and Levan
+
+<****1>A special nucleotide system located in the regulatory part of the gene structure, inside the Promoter, is Pribnov –box and is also called the consensus system. What nucleotide series does it consist of?
+
+<????t>  TATAATG
+<????t>  TATATAG
+<????t>  GGGCGG
+<????t>  ATcAATCG
+<????t>  TCAATCAT
+
+<****2> All organisms are divided into two groups, non-cellular and cellular, in turn, cellular organisms are divided into prokaryotes and eukaryotes. What organisms do not have introns in their genes?
+
+<????t>  Bacteria and viruses
+<????t>  Eukaryotes
+<????t>  Worms
+<????t> Viruses and eukaryotes
+<????t>  Bacteria and worms
+
+<****3> What type of genes would you use to study which genes to control the synthesis of structural proteins or enzymes?
+<????t>  Structural gene
+<????t>  Regulatory gene
+<????t>  Modification gene
+<????t>  Suppressor gene
+<????t>  Lethal gene
+
+<****3> During transcription, it is also called a recognition sequence, which recognizes a single strand of DNA and copies information from it. The Sigma subunit of RNA polymerase binds to it, what is this nucleotide system called?
+
+<????t>  -35 nucleotides
+<????t>  Terminator
+<????t>  Goldberg-Hogness box
+<????t> Electors
+<????t>  TCAT-box
+
+<****3>What type of site in eukaryotes is higher than TATA - box, participating in the transcription initiation process, and influencing speed and efficiency?
+<????t>  TCAAT-box
+<????t>  GC-box
+<????t>  TATA-box
+<????t>  Terminator
+<????t>  Pribnov-box
+
+<****3> Who  conducted  an experiment on the bacteriophage T4, which damages escherichia coli, studied mutations that occur in chromosomes, showed that the gene contains individual small units, and which proposed to call the functional unit of genetic information cystron?
+<????t>  Benzer
+<????t>  Galton
+<????t> Hardy
+<????t> Levin
+<????t> Griffith
+
+<****3> What did Benzer call the smallest part of a gene that showed in his study that a gene contains individual small units and is equal to a single pair of nucleotides that cannot be separated during recombination?
+<????t>  Recon
+<????t>  Muton
+<????t>  Cystron
+<????t> Intron
+<????t> Electron
+
+<****3> What did Benzer call the smallest part of the gene capable of mutating, which in his research showed that the gene contains individual small units and is equal to one pair of nucleotides?
+<????t> Muton
+<????t> Recon
+<????t>  Intron
+<????t> Cystron
+<????t>  Gene
+
+<****3 > Location in front of structural genes, can signal the end of transcription, and if there is enough protein-enzyme in the cell, then its synthesis stops. What site is used for termination?
+<????t>  Attenuator
+<????t>  Enhancer
+<????t>  Electron
+<????t> Operator
+<????t>  Spacer
+<****3> The translation process also takes place in the ribosome in prokaryotic and eukaryotic cells, but the sedimentation dimensions of the ribosomes in them are different. Well, what ribosomes of sedimentation size do prokaryotes use?
+<????t> 70S
+<????t> 50S
+<????t> 60S
+<????t> 40S
+<????t> 30S
+
+<****3> The translation process also takes place in the ribosome in prokaryotic and eukaryotic cells, but the sedimentation dimensions of the ribosomes in them are different. Well, what ribosomes of sedimentation size do eukaryotes use?
+<????t>  80S
+<????t> 70S
+<????t> 60S
+<????t> 50S
+<????t> 40S
+
+<****3 > The function of the ribosome depends on its functional centers. We know that there are 4 types of M, A, P, PTf. For example, the binding center of m –RNA, formed from the 18 S r-RNA part of the small ribosome. Which center would you use for the initiation process?
+<????t>  M center
+<????t>  A center
+<????t>  P center
+<????t>  PTf center
+<????t>  S center
+
+<****3 > The function of the ribosome depends on its functional centers. We know that there are 4 types of M, A, P, PTf. For example, the initiating AA-t-RNA binding center during the initial translation process. Which center would you use to make the streaming process go further?
+<????t>  P center
+<????t>  M center
+<????t>  A center
+<????t>  PTf center
+<????t>  S center
+
+<****3 > The function of the ribosome depends on its functional centers. We know that there are 4 types of M, A, P, PTf. For example, the next  Aa-t-RNA binding center. Which center would you use to start the elongation process in translation
+<????t>  A center
+<????t>  M center
+<????t>  P center
+<????t>  PTf center
+<????t>  S center
+
+<****3> During translation, activated amino acids and T-RNA in the cytoplasm are used. Well, find out what function amino-acyl-t-RNA-synthetase performs?
+<????t>  t-RNA recognition and binding to the corresponding amino acid
+<????t>  Recognition of part of DNA, binding of DNA and T-RNA
+<????t>  Ribosome studies, the relationship between DNA and ribosome
+<????t>  Gene promoter recognition, operator and amino acid binding
+<????t>  Peptidyl-transferase, a-RNA and amino acid binding
+
+<****3> Determine by what features carrier RNA is used to participate in the translation process?
+<????t>  Amino acid binding site, anticodon
+<????t>  DNA and binding site, anticodon, amino acid site
+<????t>  m-RNA and binding site, DNA and binding site, anticodon
+<????t>  r-RNA and binding site, codon, peptide medium
+<????t>  amino acid, DNA and RNA polymerase binding site
+
+< ****3> Determine in what form the designation of each amino acid in the genetic code is used during the translation process?
+<????t>  Codon, triplet
+<????t>   Nucleotide, nucleomer
+<????t>  Recon, muton
+<????t>  Gene, genome
+<????t>   Monoplet, octet
+
+<****3> There are properties of the genetic code that a group of scientists have studied and identified. Determine which of the following corresponds to these properties?
+<????t>  Collinearity, codon assignment, degenerecy
+<????t>  Clarity, uniqueness, stability
+<????t>  Duplicity, collegiality, organization
+<????t>  Resealability, conservatism, regressive
+<????t>  Semi-conservative, unipolar, unique
+
+<****3> The types of RNA are involved in the translation process. One of them has two active centers, the acceptor and anticodon centers. How is the anticodon center described?
+<????t>  With three nucleotides at one of the t-RNA ends
+<????t>  With the nucleotide group in r-RNA
+<????t>  With three nucleotides at the end of the m- RNA
+<????t>  With a complementary DNA fragment to one of the m- RNA codons
+<????t>  With a complementary m- RNA portion to one of the t-RNA codons
+
+<****3> if a series of nucleotides in DNA corresponds to an amino acid series in a protein, then what property of the genetic code is expressed?
+<????t>  Collinearity
+<????t>  Continuous
+<????t>  Complementary
+<????t>  Non-resealable
+<????t>  Conservative
+
+<****3>During the translation process, information written in the language of nucleotides is exchanged into the language of amino acids. Find out what is involved in the biosynthesis of proteins?
+<????t>  m-RNA, t-RNA, ribosome
+<????t>  t-RNA, DNA, ribosome
+<????t>  DNA, a-RNA, primers
+<????t>  m-RNA, chromosomes, RNA polymerase
+<????t>  m-RNA, mitochondria, lysosome
+
+<****3> Amino acid synthesis occurs in all cells. Well, which of the following is used for the synthesis of amino acids in prokaryotes?
+<????t>  Triplets, codons
+<????t>  Operators, promoters
+<????t>  Informants, integrators
+<????t>  Introns and attenuators
+<????t>  Duplicates and quadtriplettes
+
+<****3> The given figure, what method is the doubling of the DNA molecule carried out?
+
+<????t>  Semi-conservative
+<????t>  Conservative
+<????t>  Dispersed
+<????t>  Transcript 
+<????t>  Covalent
+<****3>  The given figure, what are the connections between nucleotides located in one strand of a DNA molecule?
+
+<????t>  Phosphodiester
+<????t>  Hydrogen
+<????t>  Carboxyl
+<????t>  Peptide
+<????t>  Dispersed
+
+<****3>What function does the helicase enzyme shown in the figure?
+
+<????t>  Diverges strands of DNA molecule from one another
+<????t>  Performs the winding of strands of a DNA molecule to each other
+<????t>  Implements the addition of a young strand to two strands of a DNA molecule
+<????t>  Performs the destruction of one strand of the DNA molecule
+<????t>  Performs the destruction of two strands of the DNA molecule
+
+<****3>What function does the DNA polymerase enzyme shown in the figure perform?
+
+
+<????t>  Implements the addition of a young strand to two strands of a DNA molecule
+<????t>  Diverges strands of DNA molecule from one another
+<????t>  Performs the winding of strands of a DNA molecule to each other
+<????t>  Performs the destruction of one strand of the DNA molecule
+<????t>  Performs the destruction of two strands of the DNA molecule
+
+< ****3> What is the enzyme No. 1 shown in the figure and what is its function?
+
+
+<????t>  RNA polymerase, removal from the matrix list of the DNA molecule
+<????t>  RNA polymerase, in the matrix sequence of the DNA molecule
+<????t>  RNA polymerase, removing the matrix sequence of the DNA molecule
+<????t>  DNA polymerase, removal from the matrix list of the DNA molecule
+<????t>  DNA polymerase, carrying out the replication process in the DNA molecule
+
+<****3> Illustrated given in yellow picture  the description, which part does it associate with m-RNA?
+
+
+<????t>  A small ribosome subunit that binds to the 5th part of the MRNA, in which translation does not occur
+<????t>  A large ribosome subunit that binds to the 5th part of the MRNA, in which translation does not occur
+<????t>  Nucleosome, the process of binding to protein molecules
+<????t>  DNA polymerase, copying data from the matrix chain of a DNA molecule
+<????t>  The nucleosome, in the process of protein formation
+
+<****3> Determine which part of chromosome # 3 is shown in the figure? 
+
+
+<????t>  Short arm
+<????t> Centromere
+<????t> Chromatid
+<????t>  Long arm
+<????t>  Chromosome
+
+<****3>Determine which part of chromosome # 4 is shown in the figure? 
+
+ 
+
+
+
+
+
+
+
+
+
+<????t>  Long arm
+<????t>  Centromere
+<????t>  Chromatid
+<????t>  Short arm
+<????t>  Chromosome
+
+<****3> Determine which part of chromosome # 1 is shown in the figure?
+
+
+
+<????t>  Chromatid
+<????t>  Centromere
+<????t>  Short arm
+<????t>  Long arm
+<????t>  Chromosome
+
+<****3> Determine what parts of the polytene chromosome are represented in the figure?
+
+
+<????t>  Consists of euchromatin and heterochromatin
+<????t>  Consists of heterochromatin and amino acids
+<????t>  Consists of an exon and an intron
+<????t>  Consists of parts that are formed during the process of cell division
+<????t>  Consists of a part that occurs during the dormant period when the classification process occurs

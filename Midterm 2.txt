@@ -1,0 +1,555 @@
+Midterm 2 Molecular Biology
+ 
+*****What is the name of the factor that increases the intensity of mitosis division?
+::::::::Phytohemagglutinin
+::::::::Orcein
+::::::::Hypotonic solution
+::::::::Alcoholacetic acid
+::::::::Colchicine
+
+***** Which organoide of the cell does protein biosynthesis occur?
+::::::::Ribosomes
+::::::::Nucleus 
+::::::::Vacuole
+::::::::Mitochondria
+::::::::Lysosome
+
+***** Which scientists discovered the operon theory?
+::::::::Jacob, Mono
+::::::::F. Creek
+::::::::R. Holly, Horana, Nirenberg
+::::::::J. D. Watson
+::::::::E. D. Hershey
+
+***** What method is special DNA amplification carried out?
+::::::::PCR 
+::::::::Sequencing
+::::::::Scanning
+::::::::DNA cloning
+::::::::in situ
+
+*****in vivo, what is the name of the enzyme that protects your own DNA and protects your own DNA?
+::::::::DNA restriction
+::::::::DNA polymerase
+::::::::RNA polymerase
+::::::::ligase
+::::::::nuclease
+
+*****What is used to clone prokaryotic cells?
+::::::::plasmid phages
+::::::::virus
+::::::::mushroom
+::::::::bacteria
+::::::::E.coli
+
+*****Which method determines the order of nucleotides in DNA fragments?
+::::::::sequencing
+::::::::scan
+::::::::PCR method
+::::::::DNA cloning
+::::::::Nosern-blot
+
+***** What is the name of hybridization with a marking probe without pre-processing and electrophoresis of DNA or RNA molecules?
+::::::::Dot and slot hybridization
+::::::::Nothern-blot hybridization
+::::::::Southern-blot hybridization
+::::::::Western-blot hybridization
+::::::::in situ hybridization
+
+*****What is the approach to chemically decoupling DNA on a single nitrogenous base?
+::::::::Maxam–Gilbert sequencing
+::::::::Sanger method
+::::::::PCR method
+::::::::DNA extraction
+::::::::DNA-splitting into individual fragments
+
+*****What function does the sigma subunit perform in RNA polymerase?
+::::::::Start signal recognition in DNA molecule
+::::::::Participates in the maturation of a-RNA
+::::::::Termination of  transcription
+::::::::Termination of a –RNA synthesis
+::::::::Continue transcription
+
+*****What is the name of the m-RNA maturation process?
+::::::::Processing
+::::::::Translocation
+::::::::Transcription
+::::::::Replication
+::::::::Translation
+
+*****Which  RNA transports amino acids to ribosomes?
+::::::::t-RNA
+::::::::m-RNA
+::::::::r-RNA
+::::::::Maturing RNA
+::::::::Pre-mRNA
+
+***** Which version of the answer refers to the property of the genetic code that determines the encoding of amino acid with several codons?
+::::::::Degeneracy
+::::::::Triplet
+::::::::Universality
+::::::::Collinearity
+::::::::Comanless
+
+***** What is the name of the property of the genetic code to indicate identity in living organisms?
+::::::::Universality
+::::::::Triplet
+::::::::Degeneracy
+::::::::Collinearity
+::::::::Comanless
+
+***** What is the name of the method for determining the nucleotide sequence of a DNA fragment?
+::::::::DNA sequencing
+::::::::DNA cloning
+::::::::DNA amplification
+::::::::PCR
+::::::::DNA restriction
+
+*****What are regulatory genes that reduce the transcription of structural genes called?
+::::::::Repressor
+::::::::Corepressor
+::::::::Aporepressor
+::::::::Inductor
+::::::::Stimulant
+
+***** In which level is the regulation of prokaryotic gene activity carried out?
+::::::::Transcription
+::::::::Reparation
+::::::::Posttranscriptional
+::::::::Chromosomal
+::::::::Replication
+
+***** in Which level is the regulation of eukaryotic gene activity carried out?
+::::::::Posttranscription
+::::::::Reparation
+::::::::Chromosomal
+::::::::Replication
+::::::::Regeneration
+
+***** The level of the regulation of gene activity carried out in prokaryotes.
+::::::::Translation
+::::::::Replication
+::::::::Reparation
+::::::::Chromosomal
+::::::::Regeneration
+
+***** The level of the regulation of gene activity carried out in eukaryotes.
+::::::::Transcription
+::::::::Replication
+::::::::Reparation
+::::::::Recombination
+::::::::Chromosomal
+
+***** What abnormal structures do disturbances in gene expression regulation in eukaryotes lead to at the posttranslational level?
+::::::::Protein
+::::::::Fats
+::::::::Carbohydrate
+::::::::Monosaccharide
+::::::::Glycoside
+*****What type of transcriptional control is found in prokaryotes?
+::::::::Positive
+::::::::Positional
+::::::::Effective
+::::::::Post transcriptional
+::::::::Post translational
+
+***** The sequence of amino acid residues in the polypeptide molecule was known. What is the name of the gene in the DNA molecule that encodes this series of amino acids?
+::::::::Structural gene
+::::::::Promoter
+::::::::Pseudogen
+::::::::Operator
+::::::::Terminator
+
+< question2> The tryptophan operon is stopped by tryptophan itself. How does tryptophan stop working operon?
+::::::::Protein binds to repressor
+::::::::Communicates with the operator
+::::::::Binds to the regulator gene
+::::::::Binds to pormotor
+::::::::Binds to structural gene
+
+***** What are the processes of separation, fragmentation, identification, and copying a large number of DNA molecules called?
+::::::::DNA cloning
+::::::::DNA sequencing
+::::::::Western hybridization
+::::::::Blot hybridization
+::::::::DNA restriction
+
+< question2> The activity of the p53 gene likely to lead to:
+::::::::Activation of the "killer" receptors of genes that stop cell division of the P21 gene
+::::::::The activation of the P33 gene, the activation of genes that stop the growth of the body, genes that enhance cell division
+::::::::Activation of all genes in the genome, activation of genes that stop the metabolic process, "keloid" receptors
+::::::::Activation of genes that synthesize enzymes, activation of genes that stop cell growth, genes that seal intracellular structures
+:::::::: Activation of the P31 gene, activation of substance-blocking genes, "hydroxyl" receptors
+
+*****In what life processes is apoptosis triggered? Mark the correct answer:
+::::::::In the destruction of cells in the destruction of damaged, functionally inactive, transformed cells
+::::::::Retains damaged, functionally inactive, transformed cells
+::::::::Separable, functionally active, undamaged
+::::::::In spontaneous abortion, stillbirth, early death of children
+::::::::Retains mutant, lethal, morphologically altered cells
+
+***** What cell structures are targets for apoptosis genes – caspases?, Specify the correct answer:
+::::::::Cytoskeleton proteins: fodrin, actin; nucleolus: H1 histone, Lamin B protein
+::::::::Cytopathogenesis proteins: formin, myosin; yaderolecules: H2histone, forsane B protein
+::::::::Membrane protein, RNA polymerase, lipases, caspases
+::::::::Core proteins: H3, H4histones; Folin B
+::::::::Cytoskeleton proteins: nuclear membrane, histamine, topin B protein
+
+***** The correct definition of the stages of development of apoptosis that occur according to the program in the cell:
+::::::::DNA damage, active apoptosis genes, intracellular structure disorders, phagocytosis of cell fragments
+::::::::Tissue damage, active oncogenes, organelle destruction, tissue phagocytosis
+::::::::Gene pool damage, activation of cyclin-dependent kinase, organelle destruction, phagocytosis of the body
+::::::::Gamete damage, incorrect fertilization, embryo destruction, fetal phagocytosis
+::::::::Organ damage, active atherosclerosis genes, organ disorders, organ phagocytosis
+
+*****What conditions occur in a plant when the apoptosis precedent is incorrect?
+::::::::Syndactyly
+::::::::Hyperplasia
+::::::::Cryptorchidism
+::::::::Polydactyly
+::::::::Clinodactyly
+
+***** What  is the reason of lead to  process of apoptosis:
+::::::::Follicle atresia, lactocyte death after stopping breastfeeding, germ cell death with altered structure
+::::::::Gastric atresia, fetal red blood cell death, fetal genital death in the womb
+::::::::Atresia of the navel, death of monocytes after division, death of the zygote after fertilization
+::::::::Gonadal atresia, lymphocyte death after discontinuation of breastfeeding, nasal atresia
+::::::::Memory amnesia, behavioral atavism, psychology atresia
+
+*****Name the factor that belongs to apoptosis activators?
+::::::::Lack of cell growth factors, lack of cell contact with the supporting surface, exposure to viruses
+::::::::Lack of cell-destroying factors, lack of cell memory about the Matrix, exposure to sunlight
+::::::::Lack of cell division factors, loss of cell organelles, sunlight
+bath effect
+::::::::Lack of cell regeneration factors, loss of cell nucleus, low temperature effect
+::::::::Damaged DNA reparation, contact inhibition, photon effect
+
+***** Determine the correct sequence of morphological changes in the cell during apoptosis?
+::::::::Cell contraction, chromatin compaction, apoptosis corpuscle formation
+::::::::DNA fragmentation, phagocytosis, cell compaction
+::::::::Destruction of the nucleus, destruction of the cell membrane, apoptosis corpuscles
+::::::::Necrosis, gene mutation, cell death
+::::::::Organ contraction, cytoplasm compaction, formation of necrotic corpuscles
+
+***** Apoptosis plays an important role in the following processes.
+::::::::In life expectancy, immunity, carcinogenesis,
+::::::::In the duration of the period of sexual development, in the exchange of vitamins, in the exchange of metals
+::::::::In the duration of the reproductive period, metabolism, hormone metabolism
+::::::::Duration of gametogenesis, loss of immunity, decrease in body tone
+::::::::In active life expectancy, movement activity, loss of mental activity
+
+< question2> Biological significance of reparation:
+::::::::Ensures the resumption of normal gene function, the integrity of DNA construction
+::::::::Ensures the restoration of the normal function of the cell membrane,the integrity of the structure of organelles
+::::::::Ensures the resumption of normal metabolic activity, the integrity of RNA construction
+::::::::Ensures the restoration of normal vision of the eye, the integrity of the structure of the ribosome
+::::::::Ensures the restoration of the normal function of all organs and systems of the body, the integrity of all cell structures
+
+
+< question2>  Determine the DNA sequencing process.
+::::::::Identification and identification of nucleotide sequences in DNA
+::::::::Identification and identification of amino acid sequences
+::::::::Identification and identification of nucleotide series in primers
+::::::::Identification and identification of gene series in cell organelles
+::::::::Identification and identification of RNA nucleotide series
+
+< question2> Polymerase chain reaction (PCR method) used. 
+::::::::In order to obtain a large number of copies of DNA cuttings, it is necessary to
+in amplification
+::::::::In order to obtain a large number of copies of RNA cuttings, it is necessary to
+in amplification
+::::::::In the amplification of amino acid clippings to produce large amounts of protein copies
+::::::::In the amplification of cell cuttings, to obtain a large number of copies of the cell nucleus
+::::::::In order to obtain a large number of copies of m-RNA, t-RNA, r-RNA, their cuttings
+
+***** What is amplification?
+::::::::DNA copying
+::::::::DNA strand cutting
+::::::::Increased enzymatic activity
+::::::::Inhibition of enzymatic activity
+::::::::DNA elongation
+
+***** Application of PCR in clinical medicine.
+::::::::Diagnosis of Infectious diseases
+::::::::RNA sequence reading
+::::::::Determination of HDL levels in blood serum
+::::::::Determining the affinity of protein interactions
+::::::::Inhibition of enzymatic activity
+
+***** What method can be used to detect mutations?
+::::::::PCR
+::::::::Dynamometer
+::::::::Flow cytometry
+::::::::Elisa
+::::::::Eloctrophoresis
+
+***** Reverse transcriptional PCR is used in clinical practice?
+::::::::Diagnosis of viral infection
+::::::::Search for mutations
+::::::::Protein cleaning
+::::::::Antibody titer definitions
+::::::::Flow cytometry
+
+< question2>  What is PCR?
+::::::::Experimental method of molecular biology, which allows you to achieve a significant increase in the small concentration of certain nucleic acid fragments
+::::::::Determination of the concentration of a pharmacological drug in the blood serum
+::::::::Method for creating a protein product in a sample
+::::::::Antigen-determination of antibody binding strength
+::::::::Allows for this transfer to the hand to increase the number of known nucleic acid fragments
+
+***** How much temperature is required for denaturation?
+::::::::93-96 degree
+::::::::70-80 degree
+::::::::100 degree
+::::::::40-50 degree
+::::::::110-130 degree
+
+***** What purpose  is PCR used?
+::::::::Pharmacogenetics, forensics, clinical medicine
+::::::::Philosophy, forensics, agriculture
+::::::::Sport, in DNA copying, hemoglobin detection
+::::::::In determining the effect of harmonics in the blood
+::::::::In the interaction of enzymes
+
+***** What is PCR reverse transcription?
+::::::::Amplification method specific fragment ribonucleic acid (RNA) reading
+::::::::Reverse DNA sequence reading
+::::::::Direct DNA sequence reading, showing ribosomes
+::::::::Protein synthesis from DNA fragment
+::::::::Indirect detection of DNA sequences (RNA) types reading
+
+***** What does the number of cell divisions in the body depend on?
+::::::::Body age, number of telomere repetitions, body type
+::::::::Organ age, number of centromere repetitions, organ type
+::::::::.Tissue age, number of nuclei in a cell, organism class
+::::::::Cell age, number of cytoplasm in the cell, family of the organism
+::::::::Organelles age, number of organelles in the cell, representative of the body
+
+<question2 The levels of the genetic material of the cell?
+::::::::Gene, chromosomal, genomic
+::::::::Genotypic, phenotypic, membership
+::::::::Nucleotide, nucleomeric, nucleophobic
+::::::::Organ, tissue, organ
+::::::::Organ, cytoplasmic, nuclear
+
+***** Find the stages in which cell genes (genetic material) are active?
+::::::::Prophase, interphase, in DNA synthesis
+::::::::Metaphase, anaphase, RNA synthesis
+::::::::In mitosis, amitosis, organelle synthesis
+::::::::In gamete synthesis, separation of organs by organelles
+::::::::Proliferation, promotion, in cell synthesis
+
+***** Where is the haploid set of chromosomes?
+::::::::In mature germ cells, mature egg cell and sperm
+::::::::In mature Soma cells, mature hair and skin cells
+::::::::In mature organs, mature heart and liver cells
+::::::::In mature diploid cells, mature testes and ovaries
+::::::::In mature germ cells of the embryo, newborn and mature fetus
+
+*****Forms hereditary material in a haploid set of chromosomes?
+::::::::Genome
+::::::::Phenotype
+::::::::Genotype
+::::::::Gene pool
+::::::::Karyotype
+
+< question2>Factors accelerating mitosis?
+::::::::Phytohemagglutinin
+::::::::Colchicine
+::::::::Weak doses of antibiotics
+::::::::Ferromones
+::::::::Cell necrotic factors
+
+< question2>  Haploid(n) set of chromosomes characteristic.
+::::::::Mature sex cells
+::::::::Mature soma cells
+::::::::To immature egg cell and sperm
+::::::::To muscle cells
+::::::::For mature embryos
+
+*****specify protein-enzymes involved in the regulation of the mitotic cycle?
+::::::::cyclins and cyclin-dependent kinases
+::::::::quinine-dependent kinases and cyclins
+::::::::cyclin-dependent kinases and proteins
+::::::::pterins and cyclin-dependent kinases
+::::::::phosphate-dependent kinases and cyclins
+
+*****How is the regulation of kinase activity implemented?
+::::::::from phosphorylation or dephosphorylation of kinases
+::::::::citrine binding
+::::::::cyclosporine binding
+::::::::from adenine binding
+::::::::from Binding of cyclins to inhibitors
+
+<question3 > Leads to an increase in the activity of the P 53 protein?
+::::::::Increased synthesis of inhibitory proteins of cell proliferation
+::::::::Decreased activation of apoptosis-supporting genes
+::::::::Increased activation of genes that support cell division
+::::::::Increased activation of the P25 gene
+::::::::Reduced activation of the P21 gene
+
+***** Enzymes that play a crucial role in the process of the cell cycle?
+::::::::Protein kinases
+::::::::DNA polymerase
+::::::::Citrines
+::::::::Cyclin dependant lipases
+::::::::Lipases
+
+***** Extracellular regulator of the process of cell division?
+::::::::Epidermal growth factor
+::::::::Epinephral growth factor
+::::::::Antagonistsanalogic
+::::::::Antigens
+::::::::Epidural growth factor
+
+***** Mechanisms of gene (point) mutation?
+::::::::Exchange of nitrogen bases, nucleotide dropping, nucleotide addition
+::::::::Penetration of chromatid, chromosome, chromonema
+::::::::Penetration of nucleomers, nucleosomes, microfibrils
+::::::::Loss of individual chromosomes, genomes, chromatids
+::::::::Changes in the computational order of nucleotides, chromosomes, genomes
+
+***** Leads to Gene (point) mutations?
+::::::::Chromosome, changes in the number of Genes, Genomes
+::::::::Changes in gene structure, amino acid structure of proteins, read Order shift
+::::::::Changes in the amino acid composition of lipids, metals, DNA
+::::::::Changes in color, smell, protein encoded by the gene
+::::::::Absence of polysaccharides, lipids, metals
+
+***** Types of gene (point) mutations?
+::::::::Transits, transverses, read order shifts
+::::::::Translation, transgenose, replication read order shift
+::::::::Translocations, transportations, transportations
+::::::::Transpositions, transformations, transcription read Order shift
+::::::::Transductions, fertility, translation read order shift
+
+***** How do  mutations classify due to their impact on the ability to survive?
+::::::::Neutral, harmful, useful
+::::::::No necessary, vital, vital ability
+::::::::Unexpected, accelerated, colored
+::::::::Starter, aged, rejuvenated
+::::::::Final, figured, fiscal
+
+***** Will there be mutations depending on the type and direction of inheritance?
+::::::::Sufficient, representative
+::::::::Additional, encountered
+::::::::Regressive, reparative
+::::::::Direct (direct), dominant
+::::::::Wave-like, migrating
+
+*****Mechanism of   point  mutations?
+::::::::Loss and addition of individual nucleotides, exchange of bases
+::::::::Loss of shoulders of individual chromosomes, genomes, genes
+::::::::Loss of centromere, centriole, veretena filaments
+::::::::Loss of individual nucleosomes, nucleomers, chromatids
+::::::::Addition of chromatid, chromosome, genome
+
+***** Mutations that cause chromosomal diseases?
+::::::::Gene, point, replication errors
+::::::::Genomic, chromosomal, aneuploidy
+::::::::Chromonemic, chromafinin, nucleosomal
+::::::::Transits, transverses, Read order shifts
+::::::::Transverses, reparations and replication errors
+
+***** Causes of chromosomal aberrations?
+::::::::Division of the chromosome part
+::::::::Chromosome detachment
+::::::::Addition and substitution of nucleotide pairs
+::::::::Dropping of nucleotide pairs
+::::::::Changes in their number due to improper separation of chromosomes during mitosis or meiosis
+
+***** Ensures the stability of the genetic material?
+::::::::Diploid set of DNA, duplicated nucleotides in DNA
+::::::::Diploid set of RNA, repeating nucleotides in RNA
+::::::::Chromosome redundancy, increase in chromosome number
+::::::::Duplication of some chromosomes, parts of the chromosome,
+::::::::Unicality of chromosomes and genomes
+
+***** Translocations related to chromosomal mutations?
+::::::::reciprocal, non reciprocal, Robertson
+::::::::Reparable, non-reparable, 
+::::::::Direct, reverse, Darwinian
+::::::::Mutational, segregation, regressive
+::::::::Relevant, not relevant, tall
+
+***** How can occurs  recombinative variation?
+::::::::Gametogenesis, germ cell maturation, meiosis
+::::::::Homeostasis, genital maturation, mitosis
+::::::::Gametopathy, maturation of organs and systems, metaphase
+::::::::Organogenesis, organ maturation, mitosis
+::::::::Morphogenesis, organelle maturation, telophase
+
+*****Determine what processes occur in the S stage of the cell cycle:
+::::::::DNA doubling
+::::::::Interphase cell regeneration
+::::::::RNA and proteins are synthesized
+::::::::Cell division occurs
+::::::::Cell is divided  during the dormant period
+
+*****Define what processes take place in the G2 phase of the cell cycle:
+::::::::RNA and proteins are synthesized, energy is accumulated
+::::::::Interphase cell regeneration
+::::::::DNA doubling
+::::::::Cell division occurs
+::::::::The cell is classified during the dormant period
+
+*****Determine what processes occur in the G1 stage of the cell cycle:
+::::::::Interphase cell regeneration
+::::::::DNA doubling
+::::::::RNA and proteins are synthesized
+::::::::Cell division occurs
+::::::::The cell is divided  during the dormant period
+
+***** Determine what processes occur in Phase m of the cell cycle:
+::::::::Cell division occurs
+::::::::Interphase cell regeneration
+::::::::RNA and proteins are synthesized
+::::::::DNA doubling
+::::::::The cell is divided during the dormant period
+
+***** Determine what processes occur in the G0 phase of the cell:
+::::::::The cell is classified during the dormant period
+::::::::DNA doubling
+::::::::Interphase cell regeneration
+::::::::RNA and proteins are synthesized
+::::::::Cell division occurs
+
+*****Determine which phase of mitotic division is characteristic and what is characteristic of the view given in the figure:
+
+::::::::Metaphase
+::::::::Prophase
+::::::::Anaphase
+::::::::Telophase
+::::::::Cytokinesis
+
+*****Determine which phase of mitotic division is characteristic and what is characteristic of the view given in the figure:
+
+::::::::Anaphase
+::::::::Prophase
+::::::::Metaphase
+::::::::Telophase
+::::::::Cytokinesis
+
+*****Determine which phase of mitotic division is characteristic and what is characteristic of the view given in the figure:
+
+::::::::Prophase
+::::::::Anaphase
+::::::::Metaphase
+::::::::Telophase
+::::::::Cytokinesis
+
+*****Determine which phase of mitotic division is characteristic and what is characteristic of the view given in the figure:
+
+::::::::Telophase
+::::::::Anaphase
+::::::::Metaphase
+::::::::Prophase
+::::::::Cytokinesis
+
+*****Determine which phase of mitotic division is characteristic and what is characteristic of the view given in the figure:
+
+::::::::Cytokinesis
+::::::::Anaphase
+::::::::Metaphase
+::::::::Prophase
+::::::::Telophase
